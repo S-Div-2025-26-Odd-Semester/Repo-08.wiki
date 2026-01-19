@@ -1,2 +1,50 @@
 # **7.1 MOTOR SIZING CALCULATIONS**
 ## **X-AXIS MOTOR CALCULATIONS:**
+Mass of the box = 
+
+Mass of the slider = 
+
+Mass of the conveyer belt = 
+
+Total weight=
+
+Coefficient of friction between the belt and the slider=
+
+The net horizontal force=
+
+TOTAL TORQUE(INCLUDING F.O.S=1.5)=
+
+THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+
+##  **Y-AXIS MOTOR CALCULATIONS:**
+Mass of the box = 
+
+Mass of the slider = 
+
+Mass of the conveyer belt = 
+
+Total weight=
+
+Coefficient of friction between the belt and the slider=
+
+The net horizontal force=
+
+TOTAL TORQUE(INCLUDING F.O.S=1.5)=
+
+THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+
+##  **Z-AXIS MOTOR CALCULATIONS:**
+TOTAL MASS TO BE LIFTED=
+
+TOTAL FORCE=
+
+Torque=
+
+THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+
+# **7.2 ADAPTER CALCULATIONS:**
+## **ADAPTER SELECTION:**
+
+POWER VALUE=
+
+BASED ON THE POWER VALUE CALCULATIONS A 5V ADAPTER IS SUITABLE TO RUN THE MOTORS.
