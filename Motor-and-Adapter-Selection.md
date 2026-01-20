@@ -1,5 +1,7 @@
 # **7.1 MOTOR SIZING CALCULATIONS**
 
+mass of the prototype = 0.35 kg
+
 Load mass taken as 1 kg
 Pulley radius taken as 3 cm
 
